@@ -4,8 +4,16 @@
     <description>Monthly trends in the most in-demand programming languages, frameworks and tools, from Hacker News &quot;Who is Hiring?&quot; job postings since 2011.</description>
     <link>https://www.hntrends.com/</link>
     <atom:link href="https://www.hntrends.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 15 Nov 2026 04:51:00 +0000</pubDate>
-    <lastBuildDate>Sun, 15 Nov 2026 04:51:00 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 05:00:30 GMT</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:00:30 GMT</lastBuildDate>
+    <item>
+      <title>One in five December hiring posts mentions AI agents</title>
+      <description>Preliminary December 2026 figures. Through December 6, 35 of 175 postings mention AI agents. Last December, 34 of 377 postings mentioned them over the entire thread.</description>
+      <enclosure url="https://www.hntrends.com/images/202612-ai-agents.png" length="79763" type="image/png" />
+      <pubDate>Mon, 07 Dec 2026 05:00:30 GMT</pubDate>
+      <link>https://www.hntrends.com/2026/december.html</link>
+      <guid isPermaLink="true">https://www.hntrends.com/2026/december.html</guid>
+    </item>
     <item>
       <title>&quot;Who is Hiring?&quot; postings stuck near 12-year lows as AI reaches half of all jobs</title>
       <description>
