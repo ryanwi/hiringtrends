@@ -86,7 +86,7 @@ const highChartConverter = (function () {
 
 const chartBuilder = (function () {
 
-  function render( seriesData ) {
+  function render( seriesData, sharedTooltip = false ) {
     Highcharts.chart({
       chart: {
         renderTo: 'chart',
@@ -117,6 +117,8 @@ const chartBuilder = (function () {
         min: 0
       },
       tooltip: {
+        shared: sharedTooltip,
+        valueSuffix: '%'
       },
       series: seriesData
     });
@@ -137,7 +139,7 @@ const chartBuilder = (function () {
         return compareTerms.includes(val.name.toLowerCase());
       });
 
-      render( compareSeries );
+      render( compareSeries, true );
     }
   }
 
