@@ -2,14 +2,14 @@
 .NET Core
 Agile
 AI/alias[AI|Artificial Intelligence]
-AI Agents/alias[AI agent|AI agents|agentic]
+AI Agents/alias[AI agent|AI agents|coding agent|LLM agent|agentic]
 Airflow
 Android
 Ansible
 Angular 2/alias[Angular2|Angular 2]
 AngularJS/js[Angular]
 Anthropic
-API
+API/alias[APIs]
 Apollo
 App Engine/alias[App Engine|AppEngine|GAE]
 AR/alias[AR|Augmented Reality]
@@ -36,7 +36,11 @@ CakePHP
 Cassandra
 Celery
 ChatGPT
+ChatGPT or OpenAI/alias[ChatGPT|OpenAI]
 Chef
+Claude
+Claude Code
+Claude or Anthropic/alias[Claude|Anthropic]
 ClickHouse
 Clojure
 ClojureScript
@@ -95,6 +99,7 @@ Firecracker
 Flask
 Flutter
 Flux
+Forward Deployed/alias[forward-deployed|FDE|FDEs]
 Front End/alias[Front-end|Frontend]
 Full Stack/alias[Full-Stack|Fullstack|Full Stack]
 Gatsby
@@ -109,6 +114,7 @@ GPT-4
 Grafana
 Graphite
 GraphQL
+Grok
 Groovy
 gRPC
 Hadoop
@@ -135,7 +141,7 @@ Keras
 Kinesis
 Knockout/js[Knockout]
 Kotlin
-Kubernetes
+Kubernetes/alias[k8s]
 Lambda
 LAMP
 LangChain
@@ -172,6 +178,7 @@ Objective-C/alias[Objective-C|ObjectiveC|Objective C]
 Observability
 OCaml
 Onsite/alias[Onsite|On-site]
+Open Models/alias[open model|open-weight|open-weights|open weights|open weight models|open-source model|open source model|open-source language model|open source language model|open-source LLMs|open source LLMs|Llama 2|Llama 3|Llama 4|Mixtral|Mistral 7B|Mistral|Qwen|DeepSeek|Gemma|Phi|Falcon|Yi|Llama|gpt-oss|gpt-oss-20b|gpt-oss-120b]
 Open Source/alias[Open Source|open-source]
 OpenAI
 OpenCV
@@ -221,6 +228,7 @@ Selenium
 Senior
 Shell
 Sidekiq
+Site Reliability/alias[SRE|SREs]
 Snowflake
 SNS
 Solr

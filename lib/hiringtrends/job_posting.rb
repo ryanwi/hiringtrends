@@ -5,9 +5,11 @@ module HiringTrends
   class JobPosting
     attr_reader :original_text, :text
 
-    def initialize(job_description:)
+    def initialize(job_description:, posted_at: nil)
+      @posted_at = posted_at
       @original_text = job_description
-      @text = job_description.downcase
+      @visible_text = TermDiscovery::Parser.clean_text(job_description)
+      @text = @visible_text.downcase
     end
 
     def term?(term)
@@ -16,6 +18,8 @@ module HiringTrends
       return term?(term.split("/").first) || term_with_modifier?(modifier) if modifier
 
       search_term = term.downcase
+      return text.gsub(%r{https?://\S+}i, " ").match?(/(?<![\w.@])ai(?!\w)/) if search_term == "ai"
+      return model_term?(search_term) if %w[grok llama].include?(search_term)
       return true if term_in_text?(search_term)
       return true if term_special_cases?(search_term)
 
@@ -33,7 +37,7 @@ module HiringTrends
     end
 
     def original_words
-      @original_words ||= original_text.split(/[[:space:]!|\\;:,.?\/'()\[\]]/)
+      @original_words ||= @visible_text.split(/[[:space:]!|\\;:,.?\/'()\[\]]/)
     end
 
     def term_in_text?(term)
@@ -45,6 +49,25 @@ module HiringTrends
       end
 
       false
+    end
+
+    def model_term?(term)
+      return grok_model? if term == "grok"
+
+      llama_model?
+    end
+
+    def grok_model?
+      # Older posts use Grok as a company or framework name, before xAI announced its model.
+      return false if @posted_at && @posted_at < "2023-11-03"
+
+      @visible_text.match?(/\bGrok\b/) || text.match?(/\bgrok(?:\.com\b|[- ]\d)/)
+    end
+
+    def llama_model?
+      return false if @posted_at && @posted_at < "2023-02-24"
+
+      @visible_text.match?(/\bLlama(?:\s*[- ]?\d+|\b)/i)
     end
 
     def term_special_cases?(term)

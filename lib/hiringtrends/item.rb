@@ -77,7 +77,7 @@ module HiringTrends
     # accumulate mentions of term as comments are searched
     def count_terms_in_comments
       comments.each do |comment|
-        posting = HiringTrends::JobPosting.new(job_description: comment["text"])
+        posting = JobPosting.new(job_description: comment["text"], posted_at: comment["created_at"] || created_at)
 
         # identify if each term is in the comment/job description
         terms_data.each_key do |term|

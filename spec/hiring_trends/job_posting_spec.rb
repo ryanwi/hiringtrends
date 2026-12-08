@@ -87,6 +87,36 @@ describe HiringTrends::JobPosting do
       expect(comment.term?("Next.js/alias[NextJS]")).to be true
     end
 
+    it "matches AI in visible compounds and encoded pairs" do
+      ["AI-powered", "AI&#x2F;ML", "<p>AI</p>"].each do |description|
+        expect(described_class.new(job_description: description).term?("AI")).to be true
+      end
+    end
+
+    it "ignores AI inside names, domains and link destinations" do
+      description = 'OpenAI | example.ai | <a href="https://example.org/ai-jobs">Apply</a>'
+      expect(described_class.new(job_description: description).term?("AI")).to be false
+    end
+
+    it "matches names separated by an HTML-encoded slash" do
+      comment = described_class.new(job_description: "<p>Claude&#x2F;OpenAI and SRE&#x2F;SWE")
+      expect(comment.term?("Claude")).to be true
+      expect(comment.term?("SRE")).to be true
+    end
+
+    it "distinguishes the Grok model from older names and the verb" do
+      expect(described_class.new(job_description: "Grok APIs", posted_at: "2014-08-01").term?("Grok")).to be false
+      expect(described_class.new(job_description: "We grok distributed systems").term?("Grok")).to be false
+      ["Cursor/Grok", "grok-2", "grok.com"].each do |description|
+        expect(described_class.new(job_description: description).term?("Grok")).to be true
+      end
+    end
+
+    it "distinguishes Meta's Llama models from older names" do
+      expect(described_class.new(job_description: "Fat Llama", posted_at: "2019-04-01").term?("Llama")).to be false
+      expect(described_class.new(job_description: "Serving Llama 3", posted_at: "2026-12-01").term?("Llama")).to be true
+    end
+
     context "when term is golang" do
       it "counts capital G Go for golang with trailing comma" do
         comment = described_class.new(job_description: "Stack: Go, TypeScript, GraphQL, Docker + Kubernetes")
