@@ -1,0 +1,84 @@
+body {
+  --bs-body-bg: #f5f6f7;
+  --bs-body-color: #2b3137;
+  --rule: #d4d9de;
+  --accent: #ac4006;
+  color-scheme: light;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font: 1rem/1.57 system-ui, sans-serif;
+}
+.sitebar, .journal {
+  width: min(1060px, 90%);
+  padding: 0;
+  margin: auto;
+}
+a { color: #235781; text-decoration-color: #90a9be; text-underline-offset: .2em; }
+a:hover, a:focus-visible, .sitebar nav a:last-child, .opening a { color: var(--accent); }
+.sitebar, .sitebar nav, .brand { display: flex; align-items: center; gap: 1.6rem; }
+.sitebar { justify-content: space-between; padding: 1rem 0; border-bottom: 1px solid var(--rule); font-size: .94rem; }
+.sitebar a { text-decoration: none; }
+.brand { gap: .7rem; font-size: 1.1rem; font-weight: 650; letter-spacing: -.02em; color: #171c21; }
+.opening {
+  display: grid;
+  grid-template-columns: 46% 49%;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2rem;
+}
+time, small, .post-date, details, footer { color: #58616a; font-size: .9rem; }
+time { font-variant-numeric: tabular-nums; }
+h1, h2, h3, h4, figcaption { color: #171c21; font-weight: 620; letter-spacing: -.03em; }
+h1 { font-size: clamp(1.75rem, 3vw, 2.18rem); letter-spacing: -.028em; line-height: 1.16; margin: .75rem 0 1.25rem; text-wrap: balance; }
+.opening p { font-size: 1.04rem; margin-bottom: 1.4rem; }
+.opening a { font-weight: 550; text-decoration: none; }
+.opening a:hover { text-decoration: underline; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; margin: .5rem 0; }
+figcaption { font-size: 1rem; letter-spacing: -.01em; }
+h2, h3, .section-heading { font-size: 1.27rem; text-transform: none; letter-spacing: -.015em; color: #171c21; margin-bottom: .9rem; }
+h4 { font-size: 1.05rem; }
+article p, [role=main] p { max-width: 70ch; }
+p + h2, .post, #compare-heading { margin-top: 2rem; }
+.sidebar-module { padding: 0; margin: 0 0 2rem; background: none; font-size: .94rem; }
+.sidebar ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: .28rem; }
+.sidebar li:nth-child(-n+5) { grid-column: 1/-1; }
+.sidebar li a, .compare-links a { text-decoration: none; }
+.sidebar li a:hover, .compare-links a:hover { text-decoration: underline; }
+.compare-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 220px),1fr)); gap: 0 1.5rem; }
+.compare-links a { display: block; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: .38rem 0; background: none; font-size: .95rem; }
+.btn { border-radius: 4px; }
+#mc-embedded-subscribe, .btn-success, .btn-secondary { margin-top: .4rem; background: #34485a; color: #fff; border: none; font-weight: 600; }
+#compare, footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding: 2rem 0; }
+#compare .btn { margin: 0; }
+#term_comparisons { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 145px),1fr)); }
+#term_comparisons > div { width: auto; }
+#mc-embedded-subscribe:hover, .btn-success:hover, .btn-secondary:hover { background: #1d3449; }
+.sitebar nav a { color: #394552; }
+.sitebar nav a:hover { text-decoration: underline; }
+.post-date { margin-bottom: .65rem; }
+.post h3 { margin-bottom: .35rem; }
+.nav-tabs { --bs-nav-tabs-link-active-bg: transparent; }
+.nav-tabs .nav-link { color: #235781; border: 0; border-bottom: 2px solid transparent; }
+.nav-tabs .nav-link.active { color: #171c21; border-color: #e46018; font-weight: 600; }
+#data, #compare { scroll-margin-top: 1rem; }
+.table { --bs-table-bg: transparent; font-size: .93rem; font-variant-numeric: tabular-nums; text-align: right; }
+.table :is(th,td) { padding: .34rem .65rem; }
+.table th { font-size: .85rem; color: #49535d; }
+.table tbody tr:hover { background: #e9edf1; }
+.table :is(th,td):first-child { text-align: left; }
+.table .positive, .table .negative { background: transparent; color: #146743; }
+.table .negative { color: #a03627; }
+@media (max-width: 850px) {
+  .opening { grid-template-columns: 1fr; gap: 1.5rem; }
+  .sitebar { flex-direction: column; align-items: start; gap: .75rem; }
+  .sitebar nav { width: 100%; justify-content: space-between; gap: .4rem; font-size: .88rem; }
+  .sidebar { margin-top: 2rem; }
+  #chart_filter > .row > .col { flex: 0 0 100%; }
+  #chart_filter > .row > :nth-child(2) { display: none; }
+  #chart_filter > .row > :last-child { order: -1; }
+  #chart_filter > .row > :first-child { order: -2; }
+  .table { font-size: .85rem; }
+}

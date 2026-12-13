@@ -4,13 +4,13 @@
     <description>Monthly trends in the most in-demand programming languages, frameworks and tools, from Hacker News &quot;Who is Hiring?&quot; job postings since 2011.</description>
     <link>https://www.hntrends.com/</link>
     <atom:link href="https://www.hntrends.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 08 Dec 2026 15:49:23 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 15:49:23 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 23:52:48 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:52:48 GMT</lastBuildDate>
     <item>
       <title>AI agents appear in 23% of December hiring posts</title>
-      <description>Preliminary December 2026 figures through December 8. 45 of 192 postings mention AI agents. Through December 8 last year, 32 of 355 postings did. Ten mention Claude or Anthropic, six ChatGPT or OpenAI, one Grok, and one mentions an open-weight model.</description>
-      <enclosure url="https://www.hntrends.com/images/202612-ai-agents.png" length="83525" type="image/png" />
-      <pubDate>Tue, 08 Dec 2026 15:49:23 GMT</pubDate>
+      <description>December 2026 snapshot through December 12 UTC. 50 of 222 postings mention AI agents, compared with 38 of 371 postings through the same date last year. Sixteen mention Claude or Anthropic, ten ChatGPT or OpenAI, one Grok and one open-weight model. Claude Code appears in eight postings, Cursor in five and Codex in two.</description>
+      <enclosure url="https://www.hntrends.com/images/202612-ai-agents.png" length="84645" type="image/png" />
+      <pubDate>Sat, 12 Dec 2026 23:52:48 GMT</pubDate>
       <link>https://www.hntrends.com/2026/december.html</link>
       <guid isPermaLink="true">https://www.hntrends.com/2026/december.html</guid>
     </item>
