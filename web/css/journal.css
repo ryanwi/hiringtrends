@@ -82,3 +82,13 @@ p + h2, .post, #compare-heading { margin-top: 2rem; }
   #chart_filter > .row > :first-child { order: -2; }
   .table { font-size: .85rem; }
 }
+
+.report-intro { margin: 1.25rem 0; }
+.report-intro h1 { margin: .4rem 0 .65rem; }
+.report-intro p { max-width: 88ch; }
+.report-intro + #compare { margin-top: 0; padding: 1.15rem 0 1.5rem; }
+#highlights { scroll-margin-top: 1rem; }
+#compare + .row { margin-bottom: 2rem; }
+@media (max-width: 850px) {
+  #term_comparisons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
