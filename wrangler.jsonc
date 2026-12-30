@@ -3,8 +3,8 @@
   "compatibility_date": "2026-12-29",
   "workers_dev": true,
   "routes": [
-    { "pattern": "hntrends.com", "custom_domain": true },
-    { "pattern": "www.hntrends.com", "custom_domain": true }
+    { "pattern": "hntrends.com/*", "zone_name": "hntrends.com" },
+    { "pattern": "www.hntrends.com/*", "zone_name": "hntrends.com" }
   ],
   // "none" keeps the public .html addresses as they are, instead of redirecting them.
   // Folder pages such as / and /2026/ are mapped in web/_redirects.
