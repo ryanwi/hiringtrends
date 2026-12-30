@@ -7,3 +7,5 @@ tmp/
 data/*
 !data/.gitkeep
 coverage/
+
+.wrangler/

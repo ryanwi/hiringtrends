@@ -1,0 +1,7 @@
+/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=UTF-8
+
+# Keep the test address out of search engines.
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
